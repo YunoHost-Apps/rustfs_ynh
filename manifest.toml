@@ -7,7 +7,7 @@ name = "RustFS"
 description.en = "S3-compatible high-performance object storage"
 description.fr = "Stockage d'objets haute performance compatible S3"
 
-version = "1.0.7~ynh1"
+version = "1.1.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -53,10 +53,10 @@ ram.runtime = "50M"
     [resources.sources.main]
     rename = "rustfs"
     in_subdir = false
-    amd64.url = "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-x86_64-musl-v1.0.7.zip"
-    amd64.sha256 = "c90a40ba8cdc1468c71029a4d65fdd13449720183d3a8e00bc61ab09fcd448a5"
-    arm64.url = "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-linux-aarch64-musl-v1.0.7.zip"
-    arm64.sha256 = "e2c6d45105dd05df2f35547fbebfacf40dfba6ec4f8c31b86e30934faea79e76"
+    amd64.url = "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-x86_64-musl-v1.1.0.zip"
+    amd64.sha256 = "13774255d281bd54e0b8d44c63dc9e6923b64fe347eedfd23a2177733a108018"
+    arm64.url = "https://github.com/rustfs/rustfs/releases/download/1.1.0/rustfs-linux-aarch64-musl-v1.1.0.zip"
+    arm64.sha256 = "5677ac0ffcfbdf25a43242194afbe9d0f5f36a3f9d834deb75f3571b60cde1c5"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.arm64 = "rustfs-linux-aarch64-musl-v\\d+(\\.\\d+)+\\.zip"
     autoupdate.asset.amd64 = "rustfs-linux-x86_64-musl-v\\d+(\\.\\d+)+\\.zip"
